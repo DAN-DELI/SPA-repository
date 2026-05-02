@@ -16,7 +16,12 @@ export const routes = [
     init: primeraControlador
   },
   {
-    path: "segunda",
+    path: "formulario",
+    view: segunda,
+    init: segundaControlador
+  },
+  {
+    path: "listar-usuarios",
     view: segunda,
     init: segundaControlador
   }
