@@ -1,9 +1,24 @@
 {
-    "users" : [
-        {
-            "id" : "1",
-            "name" : "Dan Base",
-            "email" : "dan.mail"
-        }
-    ]
+  "users": [
+    {
+      "id": "1",
+      "name": "Dan Base",
+      "email": "dan.mail"
+    },
+    {
+      "name": "santiago",
+      "email": "assdasd@gmail.com",
+      "id": "iexT_wU"
+    },
+    {
+      "name": "Juas juas",
+      "email": "correo@sena.com",
+      "id": "p9IsN9C"
+    },
+    {
+      "name": "Nuevo fokin user",
+      "email": "nuevousuario@gmail.js",
+      "id": "UhDB3Bt"
+    }
+  ]
 }
