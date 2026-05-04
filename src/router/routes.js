@@ -1,9 +1,8 @@
-import { primeraControlador } from '../primeraControlador';
-import { segundaControlador } from '../segundaControlador';
+// import { primeraControlador } from '../primeraControlador';
+// import { segundaControlador } from '../segundaControlador';
 
-import { primera } from '../primera'
-import { segunda } from '../segunda'
-
+import { formulario, formularioController } from '../modules/formulario/index.js'; // importaciones de vista
+import { tablaUsuarios, listarUsuarios } from '../modules/users/index.js'
 
 export const routes = [
   {
@@ -11,18 +10,13 @@ export const routes = [
 
   },
   {
-    path: "primera",
-    view: primera,
-    init: primeraControlador
-  },
-  {
     path: "formulario",
-    view: segunda,
-    init: segundaControlador
+    view: formulario, // renderizar formulario
+    init: formularioController // Logica de vista
   },
   {
     path: "listar-usuarios",
-    view: segunda,
-    init: segundaControlador
+    view: tablaUsuarios, // Renderizar vista de usuario
+    init: listarUsuarios // Controlador de vista
   }
 ];

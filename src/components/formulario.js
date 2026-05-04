@@ -13,4 +13,6 @@ export const formulario = (nombre) => {
         <input type="submit" value="Enviar">
         
     </form>`;
-}
+} 
+
+// se movio

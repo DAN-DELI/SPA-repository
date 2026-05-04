@@ -1,9 +1,14 @@
 {
-    "users" : [
-        {
-            "id" : "1",
-            "name" : "Dan Base",
-            "email" : "dan.mail"
-        }
-    ]
+  "users": [
+    {
+      "id": "56b7",
+      "name": "Primer usuario",
+      "email": "correo1@correo.com"
+    },
+    {
+      "id": "a06c",
+      "name": "j",
+      "email": "j@j.com"
+    }
+  ]
 }
